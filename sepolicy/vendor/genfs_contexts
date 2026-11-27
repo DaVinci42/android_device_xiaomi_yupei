@@ -1,5 +1,6 @@
 # Camera
 genfscon sysfs /csiphy_umd_paras/csiphy_umd_paras u:object_r:sysfs_csiphy_umd_paras:s0
+genfscon sysfs /devices/platform/soc/32300000.remoteproc-cdsp/remoteproc/remoteproc1/state u:object_r:vendor_sysfs_rproc_state:s0
 
 # Displayfeature
 genfscon sysfs /devices/virtual/mi_display/disp_feature/disp-DSI- u:object_r:vendor_sysfs_displayfeature:s0
