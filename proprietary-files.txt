@@ -458,6 +458,7 @@ odm/etc/camera/xiaomi/thirdnormalpreview.json
 odm/etc/camera/xiaomi/thirdpartysnapshotjpeg.json
 odm/etc/camera/xiaomi/watermark/MiSans-Demibold.ttf
 odm/etc/camera/xiaomi/watermark/MiSans-Medium.ttf
+odm/etc/camera/xiaomi/watermark/Noto-COLRv1-emojicompat.ttf
 odm/etc/camera/xiaomi/watermark/ic_cv_film_logo.png
 odm/etc/camera/xiaomi/watermark/ic_cv_film_logo_white.png
 odm/etc/camera/xiaomi/watermark/ic_cv_logo.png
@@ -559,6 +560,9 @@ odm/etc/camera/xiaomi/watermark/ic_wp_west_lake.webp
 odm/etc/camera/xiaomi/watermark/ic_wp_wuhan.webp
 odm/etc/camera/xiaomi/watermark/ic_wp_zhang_jia_jie.webp
 odm/etc/camera/xiaomi/watermark/noise_logo.png
+odm/etc/camera/xiaomi/watermark/oxanium_bold.ttf
+odm/etc/camera/xiaomi/watermark/oxanium_medium.ttf
+odm/etc/camera/xiaomi/watermark/oxanium_regular.ttf
 odm/etc/camera/xiaomiSceneDetection.xml
 odm/etc/camera/xiaomismartaeconfig.json
 odm/etc/camera/xmi_slmt_4x_1080p.dlc
@@ -2377,7 +2381,7 @@ odm/lib64/camera/com.qti.sensor.yupei_ofilm_ov13b10_wide.so
 odm/lib64/camera/com.qti.sensormodule.yupei_aac_ov08d10_front.bin
 odm/lib64/camera/com.qti.sensormodule.yupei_ofilm_ov13b10_wide.bin
 odm/lib64/camera/com.qti.tuned.yupei_aac_ov08d10_front.bin
-odm/lib64/camera/com.qti.tuned.yupei_ofilm_ov13b10_wide.bin
+odm/lib64/camera/com.qti.tuned.yupei_ofilm_ov13b10_wide.bin|458df3054ac95170b70b8a60f885f437d20c277f
 odm/lib64/camera/components/com.mi.node.facecenter.so
 odm/lib64/camera/components/com.mi.node.gpu3rd.so
 odm/lib64/camera/components/com.mi.node.skinbeautifier.so

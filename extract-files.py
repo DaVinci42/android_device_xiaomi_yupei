@@ -124,6 +124,13 @@ blob_fixups: blob_fixups_user_type = {
     'odm/etc/audio/sku_tuna/resourcemanager_tuna_mtp.xml': blob_fixup()
         .regex_replace('logging_level" value ="0xF"', 'logging_level" value ="0x3"'),
 
+    'odm/etc/camera/camxoverridesettings.txt': blob_fixup()
+        .regex_replace('enableBackCCT = FALSE', 'enableBackCCT=FALSE')
+        .regex_replace(
+            'enableNCSQSEE2=TRUE',
+            'enableNCSQSEE2=TRUE\nenableNCSOFD=FALSE\nenableTOFInterface=FALSE\ntofModeSupported=0',
+        ),
+
     (
         'odm/etc/camera/enhance_motiontuning.xml',
         'odm/etc/camera/motiontuning.xml',
